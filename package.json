@@ -1,0 +1,23 @@
+{
+    "name": "ivelosi-dnc-app",
+    "version": "1.0.0",
+    "description": "DNC Protocol P2P Mesh Communication - Cross Platform",
+    "private": true,
+    "workspaces": [
+      "mobile",
+      "desktop",
+      "shared"
+    ],
+    "scripts": {
+      "mobile:android": "cd mobile && npm run android",
+      "mobile:ios": "cd mobile && npm run ios",
+      "desktop": "cd desktop && npm start",
+      "desktop:build": "cd desktop && npm run build",
+      "install:all": "npm install && cd mobile && npm install && cd ../desktop && npm install && cd ../shared && npm install"
+    },
+    "devDependencies": {
+      "typescript": "^5.2.2",
+      "@types/node": "^20.8.0"
+    }
+  }
+  

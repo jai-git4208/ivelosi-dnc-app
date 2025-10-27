@@ -1,0 +1,26 @@
+{
+  "name": "ivelosi-dnc-desktop",
+  "version": "1.0.0",
+  "description": "Ivelosi DNC Desktop Application",
+  "main": "dist/main/index.js",
+  "scripts": {
+    "start": "electron . --no-sandbox",
+    "dev": "concurrently \"npm run build:watch\" \"wait-on dist/main/index.js && electron . --no-sandbox\"",
+    "build": "tsc",
+    "build:watch": "tsc --watch"
+  },
+  "dependencies": {
+    "electron": "^27.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "node-wifi": "^2.0.15"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "concurrently": "^8.2.0",
+    "typescript": "^5.2.2",
+    "wait-on": "^7.0.0"
+  }
+}
